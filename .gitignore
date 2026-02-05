@@ -95,5 +95,9 @@ InitTestScene*.unity*
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
 /[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
 
+# Unity recovery files (Unity project lives in subfolder)
+/pelikehitysroolipeli/[Aa]ssets/_Recovery/
+/pelikehitysroolipeli/[Aa]ssets/_Recovery.meta
+
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
