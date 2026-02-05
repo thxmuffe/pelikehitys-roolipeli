@@ -5,6 +5,8 @@ using UnityEngine.UI;
 public class PlayerController : MonoBehaviour
 {
     Vector2 lastMovement;
+    Vector2 clickTarget;
+    bool hasClickTarget;
     Rigidbody2D rb;
     [SerializeField]
     float moveSpeed;
